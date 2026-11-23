@@ -1,0 +1,9 @@
+#secret
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Debug logs
+npm-debug.log*

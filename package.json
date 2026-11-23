@@ -1,0 +1,17 @@
+{
+    "name": "hydrogrow-learning-planning-hub",
+    "version": "1.0.0",
+    "private": true,
+    "description": "HydroGrow hydroponic farming learning and planning website",
+    "scripts": {
+        "start": "node server/server.js"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "dependencies": {
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "nodemailer": "^10.6.1"
+    }
+}
