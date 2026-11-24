@@ -679,6 +679,10 @@ header nav a:hover {
     gap: 4px;
 }
 
+.learn-sidebar span {
+    font-size: 17px;
+}
+
 .learn-lesson {
     display: flex;
     align-items: center;
@@ -740,29 +744,8 @@ header nav a:hover {
 .learn-reading-content {
     color: var(--text-muted);
     font-family: var(--font-secondary);
-    font-size: 14px;
+    font-size: 17px;
     line-height: 1.65;
-}
-
-.learn-reading-content p {
-    margin: 0 0 12px;
-}
-
-.learn-reading-content .Preservation-technique {
-    padding: 12px 14px;
-    margin: 9px 0;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    background: var(--text1);
-}
-
-.learn-reading-content .Preservation-technique h4 {
-    font-size: 15px;
-    margin: 0 0 4px;
-}
-
-.learn-reading-content .Preservation-technique p {
-    margin: 0;
 }
 
 .learn-tabs {
@@ -844,7 +827,7 @@ header nav a:hover {
     margin: 0 0 12px;
     color: var(--primary);
     font-family: var(--font-primary);
-    font-size: 15px;
+    font-size: 17px;
 }
 
 .system-diagram-card figure {
@@ -863,15 +846,16 @@ header nav a:hover {
 .system-diagram-card figcaption {
     margin-top: 8px;
     color: var(--text-muted);
-    font-size: 12px;
+    font-size: 14px;
     text-align: center;
+    font-style: italic;
 }
 
 .system-diagram-card p {
     margin: 12px 0 0;
-    font-size: 13px;
+    font-size: 16px;
     line-height: 1.6;
-    color: var(--text-muted);
+    color: var(--text2);
 }
 
 /* =====================================================
@@ -1677,6 +1661,7 @@ header nav a:hover {
 .calendar-task-panel h3 {
     margin: 8px 0;
     overflow-wrap: anywhere;
+    font-size: 17px;
 }
 
 .calendar-task-panel > p {
@@ -1685,7 +1670,7 @@ header nav a:hover {
 
 .calendar-task-panel .calendar-detail-date {
     color: var(--secondary);
-    font-size: 13px;
+    font-size: 17px;
     font-weight: 600;
 }
 
