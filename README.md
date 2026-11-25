@@ -75,11 +75,10 @@ Before running the project, make sure that the following are installed:
 
 > - Calendar entries are stored locally in the browser.
 > - The AI assistant includes a built-in local response mode when the AI service is unavailable.
-> - The Contact form currently provides front-end validation; message delivery is not connected.
 
 ## Documentation
 
-📝 [View HydroGrow Documentation]([docs/HydroGrow-Documentation.docx](https://docs.google.com/document/d/1MOLHhtqxn0aIiOxqQ7It_j85ypF4uFFKvSyNzWHeq4w/edit?usp=sharing))
+📝 [View HydroGrow Documentation](https://github.com/imjadead/HydroGrow/blob/main/Documentation/WebSys%20Documentation%20_%20Final%20Proj.%20.docx)
 
 ## ℹ️ Project Information
 
